@@ -55,7 +55,7 @@ apt update -y && apt upgrade -y --fix-missing && apt install --reinstall wget cu
 Jalankan proses instalasi di dalam sesi `screen` agar proses tetap aman jika jaringan terputus:
 
 ```bash
-screen -S setup-session bash -c "wget -q https://raw.githubusercontent.com/izzstores/sctun-v4/main/install.sh && chmod +x install.sh && ./install.sh"
+wget -q https://raw.githubusercontent.com/izzstores/sctun-v4/main/install.sh && chmod +x install.sh && ./install.sh
 ```
 
 > [!TIP]
